@@ -1,0 +1,291 @@
+/* =========================================
+   PART 1: 用户原有样式 (Core Styles)
+   ========================================= */
+:root {
+    --usu-blue: #0F2439;
+    --usu-dark: #05111a;
+    --white: #ffffff;
+    --accent: #A4D65E;
+    --fire: #FF6B6B;
+    --youtube-red: #FF0000;
+    --bg-gray: #f0f4f8;
+    --card-bg: #ffffff;
+    --item-bg: #f8fafc;
+    --item-hover: #edf2f7;
+    /* 新增 Homepage 专用变量 */
+    --tech-blue-start: #4facfe;
+    --tech-blue-end: #00f2fe;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-gray);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Header --- */
+header {
+    background: linear-gradient(135deg, var(--usu-blue) 0%, var(--usu-dark) 100%);
+    color: var(--white);
+    padding: 4rem 2rem;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+header h1 { margin: 0; font-size: 2.8rem; font-weight: 800; letter-spacing: -0.5px; }
+header .subtitle { margin-top: 10px; font-size: 1.2rem; color: var(--accent); font-weight: 600; }
+
+/* Welcome Box */
+.welcome-box {
+    max-width: 800px;
+    margin: -30px auto 30px auto;
+    background: white;
+    padding: 25px; border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center; position: relative; z-index: 10;
+}
+.welcome-box h2 { color: var(--usu-blue); margin-top: 0; font-size: 1.4rem; }
+.welcome-box p { color: #555; font-size: 0.95rem; margin-bottom: 0; }
+
+/* --- Tab Control Logic --- */
+.tab-content {
+    display: none; /* 默认隐藏 */
+    animation: fadeIn 0.4s ease-in-out;
+}
+.tab-content.active {
+    display: block; /* 激活时显示 */
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Main Layout */
+main { max-width: 1200px; margin: 2rem auto; padding: 0 20px; }
+
+/* Highlights */
+.highlight-box {
+    background-color: white; border-radius: 12px; padding: 30px; margin-bottom: 30px;
+    border-left: 6px solid var(--accent); box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.highlight-box h2 { margin-top: 0; color: var(--usu-blue); font-size: 1.8rem; }
+.highlight-box p { font-size: 1.1rem; color: #4a5568; max-width: 900px; }
+
+/* Cards */
+.card-container {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 30px; margin-top: 20px;
+}
+.card {
+    background: var(--card-bg); border-radius: 16px; padding: 25px;
+    border-top: 5px solid var(--usu-blue); box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    display: flex; flex-direction: column; transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.08); }
+.card h3 { 
+    color: var(--usu-blue); margin-top: 0; margin-bottom: 20px; font-size: 1.4rem; 
+    border-bottom: 1px solid #edf2f7; padding-bottom: 12px;
+}
+.frontier-card { border-top-color: var(--fire); background: #fffafa; }
+.frontier-card h3 { color: #c0392b; }
+
+/* Resources */
+ul.resource-list { list-style: none; padding: 0; margin: 0; flex-grow: 1; }
+ul.resource-list li {
+    display: flex; justify-content: space-between; align-items: center;
+    background-color: var(--item-bg); margin-bottom: 10px; padding: 12px 16px;
+    border-radius: 10px; transition: background 0.2s; border: 1px solid transparent;
+}
+ul.resource-list li:hover { background-color: var(--item-hover); border-color: #cbd5e0; }
+.text-group { display: flex; flex-direction: column; }
+.topic-title { font-weight: 700; color: #2d3748; font-size: 1rem; }
+.topic-desc { font-size: 0.85rem; color: #718096; margin-top: 2px; }
+
+/* Buttons */
+.play-btn {
+    display: flex; align-items: center; justify-content: center;
+    background-color: var(--youtube-red); color: white; padding: 6px 14px;
+    border-radius: 20px; text-decoration: none; font-size: 0.85rem; font-weight: bold;
+    box-shadow: 0 2px 5px rgba(255, 0, 0, 0.2); transition: all 0.2s ease; margin-left: 15px;
+}
+.play-btn:hover { background-color: #cc0000; transform: scale(1.05); }
+.link-btn { background-color: var(--usu-blue); box-shadow: 0 2px 5px rgba(15, 36, 57, 0.2); }
+.link-btn:hover { background-color: #1c3a56; }
+
+/* Toolkit & Mentors */
+.toolkit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tool-item {
+    background-color: #f1f5f9; padding: 12px; border-radius: 8px;
+    display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; font-weight: 600;
+}
+.tool-item a { color: #64748b; text-decoration: none; font-size: 1.2rem; }
+.tool-item a:hover { color: var(--usu-blue); }
+
+.mentor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.mentor-card {
+    background: white; border-radius: 12px; padding: 20px; display: flex;
+    align-items: flex-start; gap: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border: 1px solid #eee;
+}
+.mentor-img { width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); }
+.mentor-info h4 { margin: 0; color: var(--usu-blue); }
+.mentor-role { font-size: 0.8rem; color: var(--fire); font-weight: bold; text-transform: uppercase; margin-bottom: 5px; display: block;}
+.email-link { color: var(--usu-blue); font-weight: 600; text-decoration: none; font-size: 0.85rem; }
+
+.voice-card { background: #f8fafc; border-left: 4px solid var(--usu-blue); padding: 20px; border-radius: 8px; margin-bottom: 15px; }
+.voice-quote { font-style: italic; font-size: 1rem; color: #333; margin-bottom: 10px; display: block; }
+.voice-author { font-size: 0.85rem; color: #666; font-weight: bold; display: flex; align-items: center; gap: 10px;}
+.voice-tag { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-size: 0.7rem; text-transform: uppercase; }
+
+footer { text-align: center; padding: 3rem; background-color: var(--usu-blue); color: rgba(255,255,255,0.6); margin-top: 4rem; }
+footer strong { color: white; }
+
+/* === 侧边栏 CSS === */
+.sidebar {
+    height: 100%; width: 0; position: fixed; z-index: 2000; top: 0; left: 0;
+    background-color: #f4f4f9; overflow-x: hidden; transition: 0.4s;
+    padding-top: 60px; box-shadow: 2px 0 5px rgba(0,0,0,0.1); border-right: 1px solid #ddd;
+}
+.sidebar a {
+    padding: 10px 10px 10px 25px; text-decoration: none; font-size: 16px; color: #333; display: block; transition: 0.2s;
+}
+.sidebar a:hover { background-color: #e0e0e0; color: var(--usu-blue); }
+.sidebar .closebtn { position: absolute; top: 0; right: 15px; font-size: 36px; margin-left: 50px; color: #888; }
+.sidebar-header { text-align: center; font-weight: 800; color: var(--usu-blue); font-size: 1.2rem; margin-bottom: 20px; }
+.sidebar-section { margin-bottom: 25px; }
+.section-title { padding-left: 25px; font-size: 0.8rem; color: #999; text-transform: uppercase; font-weight: bold; margin-bottom: 5px; }
+.faq-box { padding: 0 25px; font-size: 0.9rem; }
+.faq-box a { padding: 0; display: inline; color: #0077cc; text-decoration: underline; }
+
+.openbtn {
+    font-size: 16px; font-weight: bold; cursor: pointer;
+    background-color: var(--usu-blue); color: white; padding: 10px 15px;
+    border: none; border-radius: 6px; position: fixed; top: 20px; left: 20px;
+    z-index: 1500; box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.openbtn:hover { background-color: #1c3a56; }
+
+#main { transition: margin-left 0.4s; }
+@media screen and (max-width: 768px) { #main { margin-left: 0 !important; } }
+
+/* =========================================
+   PART 2: Homepage Overlay (新增样式)
+   ========================================= */
+
+/* 首页覆盖层容器 */
+#landing-page {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle at center, #ffffff 0%, #eef2f3 100%);
+    /* 确保 z-index 高于 sidebar (2000) */
+    z-index: 9999; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 隐藏状态（点击开始后应用此类） */
+#landing-page.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* 气泡通用样式 */
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+    /* 使用科技蓝渐变，或者你可以用 var(--usu-blue) 配合其他色 */
+    background: linear-gradient(135deg, var(--tech-blue-start), var(--tech-blue-end));
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(41, 128, 185, 0.3);
+    font-weight: 600;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    opacity: 0.9;
+    cursor: default;
+    user-select: none;
+    animation: floatAnimation 6s ease-in-out infinite;
+    backdrop-filter: blur(5px);
+    transition: transform 0.1s ease-out; /* 视差平滑 */
+}
+
+/* 气泡高光 */
+.bubble::after {
+    content: '';
+    position: absolute;
+    top: 10%; left: 10%; width: 20%; height: 20%;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.bubble span {
+    position: relative;
+    z-index: 2;
+    line-height: 1.4;
+}
+
+/* Start 按钮容器 */
+.start-btn-container {
+    position: absolute;
+    bottom: 15%;
+    z-index: 100;
+    text-align: center;
+}
+
+/* Start 按钮样式 */
+.start-btn {
+    display: inline-block;
+    padding: 15px 60px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    background: linear-gradient(90deg, var(--tech-blue-start), var(--tech-blue-end));
+    border-radius: 50px;
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.4);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 242, 254, 0.7);
+}
+
+/* 按钮光晕扫过效果 */
+.start-btn::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%; width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+    transition: 0.5s;
+}
+.start-btn:hover::before {
+    left: 100%;
+}
+
+@keyframes floatAnimation {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* 移动端适配 Homepage */
+@media (max-width: 768px) {
+    .bubble { opacity: 0.8; animation: none !important; }
+    .start-btn-container { bottom: 10%; }
+}

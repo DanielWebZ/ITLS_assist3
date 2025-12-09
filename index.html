@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USU ITLS Roadmap</title>
+    <meta name="description" content="Undergraduate roadmap for USU ITLS students.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="landing-page">
+    <div class="bubble" style="width: 200px; height: 200px; top: 15%; left: 15%; background: linear-gradient(135deg, #667eea, #764ba2);" data-speed="2">
+        <span>Simplify Hard Concepts</span>
+    </div>
+
+    <div class="bubble" style="width: 160px; height: 160px; top: 25%; right: 20%; background: linear-gradient(135deg, #a18cd1, #fbc2eb); font-size: 0.9rem; color: #333;" data-speed="-1">
+        <span>Cognitive Load<br>ADDIE<br>UDL...</span>
+    </div>
+
+    <div class="bubble" style="width: 180px; height: 180px; bottom: 30%; left: 25%; background: linear-gradient(135deg, #89f7fe, #66a6ff);" data-speed="1.5">
+        <span>Boost Your<br>Learning Efficiency</span>
+    </div>
+
+    <div class="bubble" style="width: 220px; height: 220px; bottom: 20%; right: 10%; background: linear-gradient(135deg, #4facfe, #00f2fe);" data-speed="-2">
+        <span>Guide Your<br>Academic &<br>Career Path</span>
+    </div>
+
+    <div class="bubble" style="width: 60px; height: 60px; top: 50%; left: 50%; opacity: 0.4; filter: blur(3px);" data-speed="0.5"></div>
+    <div class="bubble" style="width: 90px; height: 90px; top: 10%; right: 40%; opacity: 0.3; filter: blur(5px);" data-speed="3"></div>
+
+    <div class="start-btn-container">
+        <a onclick="enterSite()" class="start-btn">Start Journey</a>
+    </div>
+</div>
+
+<div id="mySidebar" class="sidebar">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+    
+    <div class="sidebar-header">ITLS Assist</div>
+
+    <div class="sidebar-section">
+        <div class="section-title">📅 Roadmap</div>
+        <a href="#" onclick="openTab('year1')">Year 1: Foundations</a>
+        <a href="#" onclick="openTab('year2')">Year 2: Design & UX</a>
+        <a href="#" onclick="openTab('year3')">Year 3: Tech & Data</a>
+        <a href="#" onclick="openTab('year4')">Year 4: Career</a>
+    </div>
+
+    <div class="sidebar-section">
+        <div class="section-title">👥 Mentorship</div>
+        <a href="#" onclick="openTab('mentors')">Advisors & Contacts</a>
+    </div>
+
+    <div class="sidebar-section faq-box">
+        <div class="section-title">❓ Student FAQ</div>
+        <p><strong>Feedback:</strong> <a href="mailto:jenny.kearl@usu.edu">Email Advisor</a></p>
+        <hr>
+        <p><strong>Weekly Resources:</strong> (Updated weekly)</p>
+    </div>
+</div>
+
+<button class="openbtn" onclick="openNav()">☰ Menu</button>
+
+<div id="main">
+    <header>
+        <h1>USU ITLS / HEDI</h1>
+        <div class="subtitle">Instructional Technology & Learning Sciences</div>
+    </header>
+
+    <div class="welcome-box">
+        <h2>👏 Welcome to the Aggie Family!</h2>
+        <p>The ITLS department at USU is world-class. Your journey here isn't just about becoming a teacher—it's about learning to <strong>design human experiences</strong>.</p>
+    </div>
+
+    <main>
+        <div id="year1" class="tab-content active">
+            <div class="highlight-box">
+                <h2>🎯 Year 1: Learning "How to Learn"</h2>
+                <p>Your goal is not rote memorization, but shifting your perspective. You need to understand <strong>how the human brain works</strong>.</p>
+            </div>
+            <div class="card-container">
+                <div class="card">
+                    <h3>🧠 Core Concepts</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">Behaviorism</span>
+                                <span class="topic-desc">Understanding motivation, rewards, and habits.</span>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=H6LEcM0E0io" target="_blank" class="play-btn"><span>▶</span> Play</a>
+                        </li>
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">Cognitive Load Theory</span>
+                                <span class="topic-desc">Managing the brain's limited "RAM".</span>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=9wTM64QuhNU" target="_blank" class="play-btn"><span>▶</span> Play</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card frontier-card">
+                    <h3>🔥 Frontier Tech Focus</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">Prompt Engineering</span>
+                                <span class="topic-desc">Mastering "Chain of Thought" reasoning.</span>
+                            </div>
+                            <a href="https://www.youtube.com/results?search_query=chain+of+thought+prompting+tutorial" target="_blank" class="play-btn link-btn">Search</a>
+                        </li>
+                    </ul>
+                </div>
+                 <div class="card">
+                    <h3>🛠️ Toolkit</h3>
+                    <div class="toolkit-grid">
+                        <div class="tool-item">ChatGPT <a href="https://www.youtube.com/results?search_query=chatgpt+guide+for+students" target="_blank">▶</a></div>
+                        <div class="tool-item">Notion <a href="https://www.youtube.com/c/Notion" target="_blank">▶</a></div>
+                        <div class="tool-item">Canvas LMS <a href="https://www.youtube.com/results?search_query=canvas+lms+overview" target="_blank">▶</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="year2" class="tab-content">
+            <div class="highlight-box">
+                <h2>🎨 Year 2: Crafting Experiences</h2>
+                <p>Now that you have the theory, make it "usable" and "beautiful." Focus on <strong>Visual Communication</strong>.</p>
+            </div>
+            <div class="card-container">
+                <div class="card">
+                    <h3>📐 Design Principles</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">UX/UI Basics</span>
+                                <span class="topic-desc">Creating User Journey Maps and personas.</span>
+                            </div>
+                            <a href="https://www.youtube.com/user/NNgroup" target="_blank" class="play-btn"><span>▶</span> Play</a>
+                        </li>
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">Visual Hierarchy</span>
+                                <span class="topic-desc">Guiding the user's eye through layout.</span>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=GZk5C507QhI" target="_blank" class="play-btn"><span>▶</span> Play</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card frontier-card">
+                    <h3>🔥 Frontier Tech Focus</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">AI Image Gen</span>
+                                <span class="topic-desc">Midjourney/Firefly. Focus on style consistency.</span>
+                            </div>
+                            <a href="https://www.youtube.com/results?search_query=midjourney+consistent+style" target="_blank" class="play-btn link-btn">Search</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>🛠️ Toolkit</h3>
+                    <div class="toolkit-grid">
+                        <div class="tool-item">Figma <a href="https://www.youtube.com/c/Figma" target="_blank">▶</a></div>
+                        <div class="tool-item">Midjourney <a href="https://www.youtube.com/results?search_query=midjourney+beginner+guide" target="_blank">▶</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="year3" class="tab-content">
+            <div class="highlight-box">
+                <h2>💻 Year 3: Implementation & Data</h2>
+                <p>Designs are just drawings until built. This year separates the "artists" from the "developers."</p>
+            </div>
+            <div class="card-container">
+                <div class="card">
+                    <h3>⚙️ Dev & Standards</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">Web Basics</span>
+                                <span class="topic-desc">HTML/CSS/JS. You must understand the web's structure.</span>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=D-h8L5hgW-w" target="_blank" class="play-btn"><span>▶</span> Play</a>
+                        </li>
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">xAPI</span>
+                                <span class="topic-desc">Tracking user behavior beyond just "test scores."</span>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=O4U5t5G_nQM" target="_blank" class="play-btn"><span>▶</span> Play</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card frontier-card">
+                    <h3>🔥 Frontier Tech Focus</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">Spatial Computing</span>
+                                <span class="topic-desc">WebXR & 3D. Building VR in the browser.</span>
+                            </div>
+                            <a href="https://www.youtube.com/results?search_query=webxr+tutorial" target="_blank" class="play-btn link-btn">Search</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>🛠️ Toolkit</h3>
+                    <div class="toolkit-grid">
+                        <div class="tool-item">Spline (3D) <a href="https://www.youtube.com/c/Splinetool" target="_blank">▶</a></div>
+                        <div class="tool-item">n8n <a href="https://www.youtube.com/user/n8n_io" target="_blank">▶</a></div>
+                        <div class="tool-item">VS Code <a href="https://www.youtube.com/results?search_query=vscode+setup" target="_blank">▶</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="year4" class="tab-content">
+            <div class="highlight-box">
+                <h2>🚀 Year 4: Professional & Smart Systems</h2>
+                <p>The Capstone year. Leverage <strong>AI Agents</strong> to create adaptive learning systems.</p>
+            </div>
+            <div class="card-container">
+                <div class="card">
+                    <h3>🏆 Strategy & Career</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">Adaptive Learning</span>
+                                <span class="topic-desc">Systems that adjust difficulty based on performance.</span>
+                            </div>
+                            <a href="https://www.youtube.com/results?search_query=adaptive+learning+technology" target="_blank" class="play-btn link-btn">Search</a>
+                        </li>
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">Portfolio Strategy</span>
+                                <span class="topic-desc">Showcasing your "Process" (the How).</span>
+                            </div>
+                            <a href="https://www.youtube.com/results?search_query=instructional+design+portfolio+tips" target="_blank" class="play-btn link-btn">Search</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card frontier-card">
+                    <h3>🔥 Frontier Tech Focus</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="text-group">
+                                <span class="topic-title">AI Agents</span>
+                                <span class="topic-desc">Intro to LangChain. AI with memory and tools.</span>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=aywZrzNaKjs" target="_blank" class="play-btn"><span>▶</span> Play</a>
+                        </li>
+                    </ul>
+                </div>
+                 <div class="card">
+                    <h3>🛠️ Toolkit</h3>
+                    <div class="toolkit-grid">
+                        <div class="tool-item">LangChain <a href="https://www.youtube.com/results?search_query=langchain+tutorial" target="_blank">▶</a></div>
+                        <div class="tool-item">FlutterFlow <a href="https://www.youtube.com/results?search_query=flutterflow+tutorial" target="_blank">▶</a></div>
+                        <div class="tool-item">GitHub <a href="https://www.youtube.com/results?search_query=github+readme+profile" target="_blank">▶</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="mentors" class="tab-content">
+            <div class="highlight-box">
+                <h2>👥 Your Support System</h2>
+                <p>You are not alone at USU ITLS. Contact Advisors for course issues and listen to the advice of those who came before you.</p>
+            </div>
+            
+            <h3>🎓 Advisors & Key Contacts</h3>
+            <div class="mentor-grid">
+                
+                <div class="mentor-card">
+                    <img src="images/kristy.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Kristy+Bloxham&background=0F2439&color=fff&size=128'" alt="Kristy Bloxham" class="mentor-img">
+                    <div class="mentor-info">
+                        <h4>Kristy Bloxham</h4>
+                        <span class="mentor-role">Professor & Internships</span>
+                        <p>Contact Kristy for HEDI program questions and internship opportunities.</p>
+                        <a href="mailto:kristy.bloxham@usu.edu" class="email-link">📧 kristy.bloxham@usu.edu</a>
+                    </div>
+                </div>
+
+                <div class="mentor-card">
+                    <img src="images/ramy.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Ramy+Shaaban&background=A4D65E&color=fff&size=128'" alt="Ramy Shaaban" class="mentor-img">
+                    <div class="mentor-info">
+                        <h4>Dr. Ramy Shaaban</h4>
+                        <span class="mentor-role">Program Coordinator</span>
+                        <p>Focuses on Games, VR/Simulation, and Undergraduate coordination.</p>
+                        <a href="mailto:ramy.shaaban@usu.edu" class="email-link">📧 ramy.shaaban@usu.edu</a>
+                    </div>
+                </div>
+
+                <div class="mentor-card">
+                    <img src="images/brigham.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Brigham+Haroldsen&background=FF6B6B&color=fff&size=128'" alt="Brigham Haroldsen" class="mentor-img">
+                    <div class="mentor-info">
+                        <h4>Brigham Haroldsen</h4>
+                        <span class="mentor-role">Staff Assistant</span>
+                        <p>Handles department logistics, travel funding, and general inquiries.</p>
+                        <a href="mailto:brigham.haroldsen@usu.edu" class="email-link">📧 brigham.haroldsen@usu.edu</a>
+                    </div>
+                </div>
+
+                <div class="mentor-card">
+                    <img src="images/jenny.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Jenny+Kearl&background=5D3FD3&color=fff&size=128'" alt="Jenny Kearl" class="mentor-img">
+                    <div class="mentor-info">
+                        <h4>Jenny Kearl</h4>
+                        <span class="mentor-role">Academic Advisor</span>
+                        <p>The primary contact for registration, course planning, and admin issues.</p>
+                        <a href="mailto:jenny.kearl@usu.edu" class="email-link">📧 jenny.kearl@usu.edu</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <h3 style="margin-top: 40px;">🗣️ Student Voices & Advice</h3>
+            <div class="card-container">
+                <div class="voice-card">
+                    <span class="voice-quote">"Don't just do homework! Go to the **Maker Space**. It has laser cutters and 3D printers. It was the most fun I had on campus and I built my first physical prototype there."</span>
+                    <div class="voice-author">
+                        <span>— Anonymous Senior</span>
+                        <span class="voice-tag">Campus Life</span>
+                    </div>
+                </div>
+
+                <div class="voice-card">
+                    <span class="voice-quote">"Online courses can be tough. Treat them like real appointments. Block out time on your calendar just like a physical class. Also, join **ITSA** (the student association) to network."</span>
+                    <div class="voice-author">
+                        <span>— Tonie D. (Alumni)</span>
+                        <span class="voice-tag">Study Tips</span>
+                    </div>
+                </div>
+                
+                <div class="voice-card">
+                    <span class="voice-quote">"Professors value 'helpfulness.' Many of us helped move courses to Canvas during the pandemic, and that experience became the highlight of my resume: 'Rapid ID under crisis.'"</span>
+                    <div class="voice-author">
+                        <span>— Student Volunteer</span>
+                        <span class="voice-tag">Career</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Generated for USU ITLS Students | <strong>Go Aggies! 🐮</strong></p>
+    </footer>
+
+</div>
+
+<script>
+    // ==========================================
+    // PART 3: JS LOGIC (Homepage & Sidebar)
+    // ==========================================
+
+    /* --- 1. Homepage 视差动效 --- */
+    document.addEventListener("mousemove", (e) => {
+        const bubbles = document.querySelectorAll(".bubble");
+        const x = (window.innerWidth - e.pageX * 2) / 100;
+        const y = (window.innerHeight - e.pageY * 2) / 100;
+
+        bubbles.forEach((bubble) => {
+            const speed = bubble.getAttribute("data-speed");
+            const xOffset = x * speed;
+            const yOffset = y * speed;
+            bubble.style.transform = `translate(${xOffset}px, ${yOffset}px)`;
+        });
+    });
+
+    /* --- 2. 切换逻辑：从 Homepage 到 Main Site --- */
+    function enterSite() {
+        // 获取遮罩层
+        const landing = document.getElementById("landing-page");
+        // 添加隐藏 Class
+        landing.classList.add("hidden");
+        // 确保进入后默认显示 Year 1
+        openTab('year1');
+    }
+
+    /* --- 3. 侧边栏和 Tab 逻辑 --- */
+    function openNav() {
+        document.getElementById("mySidebar").style.width = "250px";
+        if(window.innerWidth > 768) {
+            document.getElementById("main").style.marginLeft = "250px";
+        }
+    }
+
+    function closeNav() {
+        document.getElementById("mySidebar").style.width = "0";
+        document.getElementById("main").style.marginLeft = "0";
+    }
+
+    function openTab(tabId) {
+        // 1. 隐藏所有 Tab
+        var contents = document.getElementsByClassName("tab-content");
+        for (var i = 0; i < contents.length; i++) {
+            contents[i].style.display = "none";
+            contents[i].classList.remove("active");
+        }
+
+        // 2. 显示选中的 Tab
+        var target = document.getElementById(tabId);
+        if (target) {
+            target.style.display = "block";
+            target.classList.add("active");
+        }
+
+        // 3. 移动端优化：点击菜单项后自动收起侧边栏
+        if(window.innerWidth <= 768) {
+            closeNav();
+        }
+    }
+</script>
+
+</body>
+</html>
